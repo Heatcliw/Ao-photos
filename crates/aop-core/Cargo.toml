@@ -1,0 +1,7 @@
+[package]
+name = "aop-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
